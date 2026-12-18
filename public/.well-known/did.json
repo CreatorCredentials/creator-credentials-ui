@@ -15,12 +15,25 @@
         "n": "yFVknDjhTsdrzj1CpifQyvd4AA-QvpNmVIALDX0boJ7D5wvxHk06rCQ1XLLDMF0kogWHw0pklvNaVs8Jchyo3MUs2YjrRvqOngVt0HxOfQ4uOwXFOx6LBjbu_0JXpFFkVZZ7n9iF0gby1t9Nieg432vZ0D1W9whZ7q2-kdrzlejDan-053MVoV020H_WfvNkXYrGVGXeY7nrzAdO2s9BcrSjo178TO3DdNh27Ectnmq_iRMKbmc5U9ASp1YKx5d5Z8dBy8JVw3u6JZyVH_IefNosbL10tpOsoBwEUi_Wyv5H4ZnXrfuZmRRf034Dx_29Cp6ctbNhMZYpYzXcYz-34Q",
         "e": "AQAB"
       }
+    },
+    {
+      "id": "did:web:liccium.com#wgETSvcbEYagoR9sAmJPAvKpuCLAlkitpUGWQg4QhQI",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:liccium.com",
+      "publicKeyJwk": {
+        "kty": "RSA",
+        "kid": "wgETSvcbEYagoR9sAmJPAvKpuCLAlkitpUGWQg4QhQI",
+        "n": "ptuiM1ZumnlbIEOi3ACwaKNL0ChDJupqUn4dIEtsN7tNgTfFrtMgwWvAcwmCWYb-5odkGqq9L_l1xUKLk1UiUw0RBy-8uYQUqV2wLbErnTnFBbicr7jUDKtRoESQQchmVUQKzHCtWaHz8a7whXmR-aDASVp5uI3-krsDGa-nx8ACdjsmHiBWoTb8OJGC5_rIQ7BwzUdf-VoMNp13BOf_i-tdFbVdXovAbrAKwHPWbC9uCaO0pfxjTHg79jCybMFktG_APikJIlrQz7etFkkaILInUYUIqJBPXZLrZSECItxsmCGp4ckbqpXpEFwnrXAv9v__EC9mFUaFzHKlO7rSOduSeuUqD26QApApMCoypyNt_I5p3yJzaLyLyyl97tQVLxVwVU1D05vMzwZWsARfhorwRyHISvBl4FmrHYTqyIzS5bvKB6Hnb0BtNN15CpehQPX_wKf9OnRtDP4l1FaHRA-D6OTtvrQ6d9w772qvbew-KDOLwO_Q0cLPL5szkM3J",
+        "e": "AQAB"
+      }
     }
   ],
-  "authentication": [
-    "did:web:liccium.com#gal0zoSgwbkFMkDK-c2cII6IqT-7hibmQzbw0hNt8IQ"
-  ],
   "assertionMethod": [
-    "did:web:liccium.com#gal0zoSgwbkFMkDK-c2cII6IqT-7hibmQzbw0hNt8IQ"
+    "did:web:liccium.com#gal0zoSgwbkFMkDK-c2cII6IqT-7hibmQzbw0hNt8IQ",
+    "did:web:liccium.com#wgETSvcbEYagoR9sAmJPAvKpuCLAlkitpUGWQg4QhQI"
+  ],
+  "authentication": [
+    "did:web:liccium.com#gal0zoSgwbkFMkDK-c2cII6IqT-7hibmQzbw0hNt8IQ",
+    "did:web:liccium.com#wgETSvcbEYagoR9sAmJPAvKpuCLAlkitpUGWQg4QhQI"
   ]
 }
